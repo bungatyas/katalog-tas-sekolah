@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skincare Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+    <img src="img/pp tas sekolah (3).png" alt="Logo Katalog Tas Sekolah" class="pp">
+    <h1>Tas Sekolah Catalog</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang</a>
+    </nav>
+</header>
+
+    <main id="home">
+        <h2 class="judul">Katalog Tas Sekolah</h2>
+        <p class="subjudul">Pilih produk tas sekolah yang kamu inginkan.</p>
+
+        <section class="brand" id="produk">
+            <h2 class="adidas">Adidas</h2>
+            <div class="produk-list">
+                <div class="produk" onclick="tampilkanDetail(this)">
+                    <img src="img/adidas pink.jpg" alt="Tas Adidas Pink">
+                    <h3>Tas adidas pink</h3>
+                    <p>Rp 327.000</p>
+                    <button>Lihat Detail</button>
+                </div>
+
+                <div class="produk" onclick="tampilkanDetail(this)">
+                    <img src="img/adidas putih.jpg" alt="Tas adidas Putih">
+                    <h3>Tas adidas Putih</h3>
+                    <p>Rp 421.000</p>
+                    <button>Lihat Detail</button>
+                </div>
+
+                <div class="produk" onclick="tampilkanDetail(this)">
+                    <img src="img/adidass coklat.jpg" alt="Tas adidas Coklat">
+                    <h3>Tas adidas Coklat</h3>
+                    <p>Rp 315.000</p>
+                    <button>Lihat Detail</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="brand">
+            <h2 class="alto">Alto</h2>
+            <div class="produk-list">
+                <div class="produk" onclick="tampilkanDetail(this)">
+                    <img src="img/alto biru.jpg" alt="Tas alto biru">
+                    <h3>Tas Alto Biru</h3>
+                    <p>Rp 130.000</p>
+                    <button>Lihat Detail</button>
+                </div>
+
+                <div class="produk" onclick="tampilkanDetail(this)">
+                    <img src="img/alto hitam.jpg" alt="Tas alto hitam">
+                    <h3>Yas ato Hitam</h3>
+                    <p>Rp 127.000</p>
+                    <button>Lihat Detail</button>
+                </div>
+
+                <div class="produk" onclick="tampilkanDetail(this)">
+                    <img src="img/alto pink.jpg" alt="Tas alto pink">
+                    <h3>Tas alto Pink</h3>
+                    <p>Rp 100.000</p>
+                    <button>Lihat Detail</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="brand">
+            <h2 class="eiger">Eiger</h2>
+            <div class="produk-list">
+                <div class="produk" onclick="tampilkanDetail(6)">
+                    <img src="img/tas eiger pink.jpg" alt="Tas Eiger Pink">
+                    <h3>Tas Eiger Pink</h3>
+                    <p>Rp 280.000</p>
+                    <button>Lihat Detail</button>
+                </div>
+
+                <div class="produk" onclick="tampilkanDetail(7)">
+                    <img src="img/tas eiger.jpeg" alt="Tas Eiger unggu">
+                    <h3>Tas Eiger Unggu</h3>
+                    <p>Rp 250.000</p>
+                    <button>Lihat Detail</button>
+                </div>
+
+                <div class="produk" onclick="tampilkanDetail(8)">
+                    <img src="img/tas eiger.jpg" alt="Tas Eiger Biru">
+                    <h3>Tas Eiger Biru</h3>
+                    <p>Rp 268.000</p>
+                    <button>Lihat Detail</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang">
+         <h2>Tentang</h2>
+         <p>Katalog ini berisi pilihan tas sekolah dari Adidas, Alto, dan Eiger. Klik "Lihat Detail" untuk melihat produknya lebih jelas.</p>
+        </section>
+
+    </main>
+
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <button class="tutup" onclick="tutupDetail()">X</button>
+            <img id="detailGambar" src="" alt="">
+            <h2 id="detailNama"></h2>
+            <p id="detailBrand"></p>
+            <p id="detailHarga"></p>
+            <p id="detailDeskripsi"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Tas Sekolah Catalog 2026</p>
+    </footer>
+
+    <script src="scrip.js"></script>
+</body>
+</html>
